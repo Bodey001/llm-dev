@@ -1,0 +1,8 @@
+.venv/
+gpt2/
+gpt2_medium/
+*.pth
+*.csv
+*.tsv
+*.json
+the-verdict.txt
